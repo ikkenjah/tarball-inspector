@@ -1,0 +1,15 @@
+{
+  "name": "tarball-inspector",
+  "version": "0.1.0",
+  "description": "List tar entries as JSON Lines and report duplicate paths.",
+  "type": "module",
+  "bin": {
+    "tlist": "./src/tlist.ts"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/tar.ts && node --experimental-strip-types --check src/tlist.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts"
+  },
+  "author": "Paige Walsh",
+  "license": "MIT"
+}
